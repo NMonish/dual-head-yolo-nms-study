@@ -1,0 +1,7 @@
+path: datasets/UAVDT   # change to the absolute path of your prepared data set
+train: Train/images
+val: Valid/images
+names:
+  0: car
+  1: truck
+  2: bus

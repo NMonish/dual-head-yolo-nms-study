@@ -1,0 +1,16 @@
+# large or restricted files: see README
+*.zip
+*.pt
+*.onnx
+*.engine
+datasets/
+runs/
+results/
+weights/
+figures/*.png
+figdata/images/
+figdata/preview_*
+data/headmatch/
+data/headmatch_testdev/
+data/results_final/*.npz
+__pycache__/

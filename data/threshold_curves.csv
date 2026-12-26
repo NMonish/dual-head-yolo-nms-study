@@ -1,0 +1,397 @@
+model,option,threshold,F1,objects_found_pct,wrong_boxes_per_image
+YOLO26n,NMS head,0.05,0.4309,60.14,84.15
+YOLO26n,NMS head,0.06,0.4483,59.27,74.37
+YOLO26n,NMS head,0.07,0.4635,58.29,65.93
+YOLO26n,NMS head,0.08,0.4774,57.4,58.75
+YOLO26n,NMS head,0.09,0.4902,56.59,52.55
+YOLO26n,NMS head,0.1,0.5015,55.78,47.15
+YOLO26n,NMS head,0.11,0.5112,54.93,42.42
+YOLO26n,NMS head,0.12,0.5181,53.95,38.42
+YOLO26n,NMS head,0.13,0.5249,53.21,35.02
+YOLO26n,NMS head,0.14,0.5299,52.39,32.07
+YOLO26n,NMS head,0.15,0.5342,51.6,29.42
+YOLO26n,NMS head,0.16,0.5377,50.84,27.05
+YOLO26n,NMS head,0.17,0.5415,50.09,24.68
+YOLO26n,NMS head,0.18,0.5441,49.42,22.8
+YOLO26n,NMS head,0.19,0.5456,48.73,21.14
+YOLO26n,NMS head,0.2,0.5464,47.96,19.52
+YOLO26n,NMS head,0.21,0.5466,47.29,18.21
+YOLO26n,NMS head,0.22,0.547,46.56,16.75
+YOLO26n,NMS head,0.23,0.5465,45.94,15.69
+YOLO26n,NMS head,0.24,0.5456,45.29,14.65
+YOLO26n,NMS head,0.25,0.545,44.69,13.68
+YOLO26n,NMS head,0.26,0.5438,44.05,12.7
+YOLO26n,NMS head,0.27,0.5417,43.4,11.91
+YOLO26n,NMS head,0.28,0.5393,42.67,11.0
+YOLO26n,NMS head,0.29,0.5371,42.04,10.25
+YOLO26n,NMS head,0.3,0.5342,41.41,9.65
+YOLO26n,NMS head,0.31,0.531,40.76,9.03
+YOLO26n,NMS head,0.32,0.528,40.15,8.43
+YOLO26n,NMS head,0.33,0.5246,39.47,7.78
+YOLO26n,NMS head,0.34,0.5201,38.76,7.29
+YOLO26n,NMS head,0.35,0.5166,38.21,6.88
+YOLO26n,NMS head,0.36,0.5122,37.54,6.39
+YOLO26n,NMS head,0.37,0.5088,37.03,6.03
+YOLO26n,NMS head,0.38,0.5039,36.35,5.6
+YOLO26n,NMS head,0.39,0.4994,35.76,5.27
+YOLO26n,NMS head,0.4,0.4927,34.98,4.96
+YOLO26n,NMS head,0.41,0.4878,34.37,4.63
+YOLO26n,NMS head,0.42,0.483,33.8,4.36
+YOLO26n,NMS head,0.43,0.478,33.24,4.12
+YOLO26n,NMS head,0.44,0.471,32.48,3.85
+YOLO26n,NMS head,0.45,0.4658,31.9,3.59
+YOLO26n,NMS head,0.46,0.4595,31.24,3.34
+YOLO26n,NMS head,0.47,0.4539,30.65,3.12
+YOLO26n,NMS head,0.48,0.447,29.97,2.92
+YOLO26n,NMS head,0.49,0.4404,29.33,2.74
+YOLO26n,NMS head,0.5,0.4338,28.7,2.56
+YOLO26n,NMS head,0.51,0.4264,28.0,2.35
+YOLO26n,NMS head,0.52,0.419,27.33,2.2
+YOLO26n,NMS head,0.53,0.4119,26.69,2.07
+YOLO26n,NMS head,0.54,0.4051,26.09,1.93
+YOLO26n,NMS head,0.55,0.3979,25.47,1.8
+YOLO26n,NMS head,0.56,0.3906,24.85,1.7
+YOLO26n,NMS head,0.57,0.3818,24.12,1.57
+YOLO26n,NMS head,0.58,0.3749,23.55,1.48
+YOLO26n,NMS head,0.59,0.3666,22.89,1.41
+YOLO26n,NMS head,0.6,0.3597,22.34,1.31
+YOLO26n,NMS head,0.61,0.351,21.66,1.24
+YOLO26n,NMS head,0.62,0.3432,21.06,1.17
+YOLO26n,NMS head,0.63,0.3356,20.47,1.09
+YOLO26n,NMS head,0.64,0.3283,19.92,1.02
+YOLO26n,NMS head,0.65,0.3195,19.27,0.94
+YOLO26n,NMS head,0.66,0.3131,18.8,0.88
+YOLO26n,NMS head,0.67,0.3056,18.25,0.83
+YOLO26n,NMS head,0.68,0.2967,17.61,0.76
+YOLO26n,NMS head,0.69,0.2871,16.93,0.7
+YOLO26n,NMS head,0.7,0.2783,16.31,0.66
+YOLO26n,NMS-free head,0.05,0.3865,60.98,109.33
+YOLO26n,NMS-free head,0.06,0.4087,59.67,93.59
+YOLO26n,NMS-free head,0.07,0.4288,58.22,80.19
+YOLO26n,NMS-free head,0.08,0.4463,56.83,69.2
+YOLO26n,NMS-free head,0.09,0.4612,55.54,60.34
+YOLO26n,NMS-free head,0.1,0.4742,54.44,53.15
+YOLO26n,NMS-free head,0.11,0.4846,53.23,47.01
+YOLO26n,NMS-free head,0.12,0.4934,52.01,41.59
+YOLO26n,NMS-free head,0.13,0.5009,50.98,37.16
+YOLO26n,NMS-free head,0.14,0.5077,50.01,33.22
+YOLO26n,NMS-free head,0.15,0.512,49.0,29.98
+YOLO26n,NMS-free head,0.16,0.516,48.06,27.03
+YOLO26n,NMS-free head,0.17,0.5189,47.15,24.47
+YOLO26n,NMS-free head,0.18,0.521,46.34,22.32
+YOLO26n,NMS-free head,0.19,0.5214,45.42,20.39
+YOLO26n,NMS-free head,0.2,0.5211,44.51,18.62
+YOLO26n,NMS-free head,0.21,0.5205,43.72,17.17
+YOLO26n,NMS-free head,0.22,0.5207,42.96,15.59
+YOLO26n,NMS-free head,0.23,0.5195,42.23,14.39
+YOLO26n,NMS-free head,0.24,0.5177,41.48,13.27
+YOLO26n,NMS-free head,0.25,0.5153,40.7,12.22
+YOLO26n,NMS-free head,0.26,0.5134,39.96,11.11
+YOLO26n,NMS-free head,0.27,0.5108,39.29,10.29
+YOLO26n,NMS-free head,0.28,0.5082,38.62,9.45
+YOLO26n,NMS-free head,0.29,0.5051,37.99,8.78
+YOLO26n,NMS-free head,0.3,0.5018,37.37,8.17
+YOLO26n,NMS-free head,0.31,0.4977,36.7,7.62
+YOLO26n,NMS-free head,0.32,0.4933,36.03,7.11
+YOLO26n,NMS-free head,0.33,0.4886,35.35,6.61
+YOLO26n,NMS-free head,0.34,0.484,34.71,6.18
+YOLO26n,NMS-free head,0.35,0.4807,34.26,5.85
+YOLO26n,NMS-free head,0.36,0.4763,33.68,5.48
+YOLO26n,NMS-free head,0.37,0.4718,33.16,5.24
+YOLO26n,NMS-free head,0.38,0.4665,32.55,4.94
+YOLO26n,NMS-free head,0.39,0.4622,32.02,4.61
+YOLO26n,NMS-free head,0.4,0.4566,31.39,4.32
+YOLO26n,NMS-free head,0.41,0.4521,30.89,4.07
+YOLO26n,NMS-free head,0.42,0.4472,30.37,3.85
+YOLO26n,NMS-free head,0.43,0.4428,29.89,3.63
+YOLO26n,NMS-free head,0.44,0.4369,29.29,3.4
+YOLO26n,NMS-free head,0.45,0.432,28.79,3.18
+YOLO26n,NMS-free head,0.46,0.4277,28.35,2.99
+YOLO26n,NMS-free head,0.47,0.4228,27.88,2.84
+YOLO26n,NMS-free head,0.48,0.4175,27.38,2.68
+YOLO26n,NMS-free head,0.49,0.4125,26.91,2.53
+YOLO26n,NMS-free head,0.5,0.4066,26.38,2.39
+YOLO26n,NMS-free head,0.51,0.4007,25.84,2.22
+YOLO26n,NMS-free head,0.52,0.395,25.35,2.12
+YOLO26n,NMS-free head,0.53,0.3901,24.92,2.03
+YOLO26n,NMS-free head,0.54,0.3852,24.5,1.92
+YOLO26n,NMS-free head,0.55,0.3801,24.07,1.82
+YOLO26n,NMS-free head,0.56,0.3756,23.7,1.74
+YOLO26n,NMS-free head,0.57,0.3694,23.17,1.63
+YOLO26n,NMS-free head,0.58,0.3643,22.75,1.53
+YOLO26n,NMS-free head,0.59,0.359,22.33,1.46
+YOLO26n,NMS-free head,0.6,0.3551,22.01,1.4
+YOLO26n,NMS-free head,0.61,0.349,21.53,1.32
+YOLO26n,NMS-free head,0.62,0.3438,21.12,1.23
+YOLO26n,NMS-free head,0.63,0.338,20.67,1.14
+YOLO26n,NMS-free head,0.64,0.3327,20.26,1.08
+YOLO26n,NMS-free head,0.65,0.328,19.89,1.0
+YOLO26n,NMS-free head,0.66,0.3224,19.47,0.95
+YOLO26n,NMS-free head,0.67,0.3166,19.05,0.91
+YOLO26n,NMS-free head,0.68,0.3108,18.62,0.84
+YOLO26n,NMS-free head,0.69,0.3042,18.14,0.79
+YOLO26n,NMS-free head,0.7,0.2982,17.71,0.74
+YOLO26n,"NMS-free head, duplicate suppression",0.05,0.4515,58.91,72.18
+YOLO26n,"NMS-free head, duplicate suppression",0.06,0.47,57.76,62.27
+YOLO26n,"NMS-free head, duplicate suppression",0.07,0.4855,56.45,53.81
+YOLO26n,"NMS-free head, duplicate suppression",0.08,0.4986,55.22,46.89
+YOLO26n,"NMS-free head, duplicate suppression",0.09,0.5091,54.09,41.29
+YOLO26n,"NMS-free head, duplicate suppression",0.1,0.5178,53.07,36.7
+YOLO26n,"NMS-free head, duplicate suppression",0.11,0.5246,52.0,32.7
+YOLO26n,"NMS-free head, duplicate suppression",0.12,0.5298,50.91,29.2
+YOLO26n,"NMS-free head, duplicate suppression",0.13,0.5339,49.98,26.34
+YOLO26n,"NMS-free head, duplicate suppression",0.14,0.5376,49.12,23.78
+YOLO26n,"NMS-free head, duplicate suppression",0.15,0.5387,48.18,21.72
+YOLO26n,"NMS-free head, duplicate suppression",0.16,0.5402,47.33,19.74
+YOLO26n,"NMS-free head, duplicate suppression",0.17,0.5404,46.5,18.11
+YOLO26n,"NMS-free head, duplicate suppression",0.18,0.5405,45.75,16.64
+YOLO26n,"NMS-free head, duplicate suppression",0.19,0.539,44.9,15.36
+YOLO26n,"NMS-free head, duplicate suppression",0.2,0.5367,44.04,14.2
+YOLO26n,"NMS-free head, duplicate suppression",0.21,0.5351,43.33,13.19
+YOLO26n,"NMS-free head, duplicate suppression",0.22,0.5337,42.62,12.08
+YOLO26n,"NMS-free head, duplicate suppression",0.23,0.5311,41.93,11.29
+YOLO26n,"NMS-free head, duplicate suppression",0.24,0.528,41.21,10.53
+YOLO26n,"NMS-free head, duplicate suppression",0.25,0.5245,40.46,9.78
+YOLO26n,"NMS-free head, duplicate suppression",0.26,0.5216,39.75,8.96
+YOLO26n,"NMS-free head, duplicate suppression",0.27,0.5182,39.12,8.4
+YOLO26n,"NMS-free head, duplicate suppression",0.28,0.5147,38.46,7.79
+YOLO26n,"NMS-free head, duplicate suppression",0.29,0.5108,37.85,7.31
+YOLO26n,"NMS-free head, duplicate suppression",0.3,0.507,37.25,6.87
+YOLO26n,"NMS-free head, duplicate suppression",0.31,0.5023,36.6,6.46
+YOLO26n,"NMS-free head, duplicate suppression",0.32,0.4973,35.95,6.09
+YOLO26n,"NMS-free head, duplicate suppression",0.33,0.4923,35.28,5.7
+YOLO26n,"NMS-free head, duplicate suppression",0.34,0.4872,34.64,5.36
+YOLO26n,"NMS-free head, duplicate suppression",0.35,0.4837,34.2,5.1
+YOLO26n,"NMS-free head, duplicate suppression",0.36,0.4789,33.63,4.81
+YOLO26n,"NMS-free head, duplicate suppression",0.37,0.4743,33.11,4.61
+YOLO26n,"NMS-free head, duplicate suppression",0.38,0.4689,32.51,4.36
+YOLO26n,"NMS-free head, duplicate suppression",0.39,0.4643,31.98,4.09
+YOLO26n,"NMS-free head, duplicate suppression",0.4,0.4584,31.35,3.85
+YOLO26n,"NMS-free head, duplicate suppression",0.41,0.4537,30.85,3.65
+YOLO26n,"NMS-free head, duplicate suppression",0.42,0.4487,30.34,3.46
+YOLO26n,"NMS-free head, duplicate suppression",0.43,0.4442,29.87,3.27
+YOLO26n,"NMS-free head, duplicate suppression",0.44,0.4381,29.27,3.08
+YOLO26n,"NMS-free head, duplicate suppression",0.45,0.433,28.76,2.89
+YOLO26n,"NMS-free head, duplicate suppression",0.46,0.4286,28.33,2.72
+YOLO26n,"NMS-free head, duplicate suppression",0.47,0.4236,27.86,2.6
+YOLO26n,"NMS-free head, duplicate suppression",0.48,0.4183,27.36,2.45
+YOLO26n,"NMS-free head, duplicate suppression",0.49,0.4131,26.89,2.32
+YOLO26n,"NMS-free head, duplicate suppression",0.5,0.4073,26.37,2.2
+YOLO26n,"NMS-free head, duplicate suppression",0.51,0.4013,25.83,2.05
+YOLO26n,"NMS-free head, duplicate suppression",0.52,0.3956,25.34,1.96
+YOLO26n,"NMS-free head, duplicate suppression",0.53,0.3906,24.91,1.88
+YOLO26n,"NMS-free head, duplicate suppression",0.54,0.3857,24.49,1.78
+YOLO26n,"NMS-free head, duplicate suppression",0.55,0.3805,24.06,1.69
+YOLO26n,"NMS-free head, duplicate suppression",0.56,0.376,23.68,1.63
+YOLO26n,"NMS-free head, duplicate suppression",0.57,0.3697,23.17,1.53
+YOLO26n,"NMS-free head, duplicate suppression",0.58,0.3646,22.75,1.44
+YOLO26n,"NMS-free head, duplicate suppression",0.59,0.3593,22.33,1.37
+YOLO26n,"NMS-free head, duplicate suppression",0.6,0.3553,22.01,1.32
+YOLO26n,"NMS-free head, duplicate suppression",0.61,0.3493,21.53,1.24
+YOLO26n,"NMS-free head, duplicate suppression",0.62,0.3441,21.12,1.16
+YOLO26n,"NMS-free head, duplicate suppression",0.63,0.3383,20.67,1.08
+YOLO26n,"NMS-free head, duplicate suppression",0.64,0.3329,20.26,1.02
+YOLO26n,"NMS-free head, duplicate suppression",0.65,0.3282,19.89,0.95
+YOLO26n,"NMS-free head, duplicate suppression",0.66,0.3226,19.47,0.9
+YOLO26n,"NMS-free head, duplicate suppression",0.67,0.3168,19.05,0.86
+YOLO26n,"NMS-free head, duplicate suppression",0.68,0.311,18.62,0.8
+YOLO26n,"NMS-free head, duplicate suppression",0.69,0.3043,18.14,0.76
+YOLO26n,"NMS-free head, duplicate suppression",0.7,0.2983,17.71,0.72
+YOLOv10n,NMS head,0.05,0.4221,58.8,84.72
+YOLOv10n,NMS head,0.06,0.4408,57.81,73.89
+YOLOv10n,NMS head,0.07,0.4579,56.87,64.74
+YOLOv10n,NMS head,0.08,0.4724,55.95,57.23
+YOLOv10n,NMS head,0.09,0.4844,55.03,51.06
+YOLOv10n,NMS head,0.1,0.4945,54.18,45.94
+YOLOv10n,NMS head,0.11,0.5039,53.43,41.48
+YOLOv10n,NMS head,0.12,0.5116,52.61,37.52
+YOLOv10n,NMS head,0.13,0.518,51.92,34.34
+YOLOv10n,NMS head,0.14,0.5234,51.18,31.41
+YOLOv10n,NMS head,0.15,0.5273,50.5,29.03
+YOLOv10n,NMS head,0.16,0.5306,49.75,26.71
+YOLOv10n,NMS head,0.17,0.5341,49.11,24.62
+YOLOv10n,NMS head,0.18,0.5362,48.48,22.89
+YOLOv10n,NMS head,0.19,0.538,47.87,21.28
+YOLOv10n,NMS head,0.2,0.5397,47.27,19.75
+YOLOv10n,NMS head,0.21,0.5407,46.68,18.38
+YOLOv10n,NMS head,0.22,0.5413,46.02,16.99
+YOLOv10n,NMS head,0.23,0.541,45.47,15.99
+YOLOv10n,NMS head,0.24,0.5408,44.89,14.93
+YOLOv10n,NMS head,0.25,0.5401,44.29,13.94
+YOLOv10n,NMS head,0.26,0.5387,43.63,12.98
+YOLOv10n,NMS head,0.27,0.5367,43.0,12.2
+YOLOv10n,NMS head,0.28,0.5347,42.35,11.36
+YOLOv10n,NMS head,0.29,0.5329,41.8,10.68
+YOLOv10n,NMS head,0.3,0.5311,41.28,10.02
+YOLOv10n,NMS head,0.31,0.5289,40.71,9.36
+YOLOv10n,NMS head,0.32,0.5258,40.12,8.83
+YOLOv10n,NMS head,0.33,0.5229,39.56,8.3
+YOLOv10n,NMS head,0.34,0.5193,38.92,7.76
+YOLOv10n,NMS head,0.35,0.5158,38.36,7.35
+YOLOv10n,NMS head,0.36,0.5117,37.74,6.89
+YOLOv10n,NMS head,0.37,0.5083,37.21,6.5
+YOLOv10n,NMS head,0.38,0.5047,36.63,6.03
+YOLOv10n,NMS head,0.39,0.5009,36.11,5.71
+YOLOv10n,NMS head,0.4,0.496,35.46,5.31
+YOLOv10n,NMS head,0.41,0.4912,34.85,4.99
+YOLOv10n,NMS head,0.42,0.4867,34.29,4.69
+YOLOv10n,NMS head,0.43,0.4817,33.71,4.41
+YOLOv10n,NMS head,0.44,0.4762,33.05,4.07
+YOLOv10n,NMS head,0.45,0.4712,32.49,3.82
+YOLOv10n,NMS head,0.46,0.4658,31.9,3.59
+YOLOv10n,NMS head,0.47,0.4609,31.39,3.41
+YOLOv10n,NMS head,0.48,0.4565,30.9,3.17
+YOLOv10n,NMS head,0.49,0.4509,30.34,2.99
+YOLOv10n,NMS head,0.5,0.4456,29.8,2.8
+YOLOv10n,NMS head,0.51,0.4383,29.1,2.6
+YOLOv10n,NMS head,0.52,0.4315,28.47,2.46
+YOLOv10n,NMS head,0.53,0.4258,27.94,2.33
+YOLOv10n,NMS head,0.54,0.4194,27.35,2.16
+YOLOv10n,NMS head,0.55,0.4133,26.79,2.01
+YOLOv10n,NMS head,0.56,0.406,26.16,1.89
+YOLOv10n,NMS head,0.57,0.3975,25.42,1.76
+YOLOv10n,NMS head,0.58,0.3913,24.89,1.66
+YOLOv10n,NMS head,0.59,0.3854,24.4,1.56
+YOLOv10n,NMS head,0.6,0.3785,23.82,1.47
+YOLOv10n,NMS head,0.61,0.3696,23.1,1.36
+YOLOv10n,NMS head,0.62,0.3628,22.56,1.28
+YOLOv10n,NMS head,0.63,0.3532,21.8,1.18
+YOLOv10n,NMS head,0.64,0.3458,21.23,1.11
+YOLOv10n,NMS head,0.65,0.337,20.56,1.03
+YOLOv10n,NMS head,0.66,0.3286,19.93,0.98
+YOLOv10n,NMS head,0.67,0.3196,19.26,0.9
+YOLOv10n,NMS head,0.68,0.3112,18.64,0.83
+YOLOv10n,NMS head,0.69,0.3032,18.07,0.79
+YOLOv10n,NMS head,0.7,0.2951,17.49,0.74
+YOLOv10n,NMS-free head,0.05,0.3893,60.34,105.86
+YOLOv10n,NMS-free head,0.06,0.4118,59.0,90.19
+YOLOv10n,NMS-free head,0.07,0.4314,57.67,77.57
+YOLOv10n,NMS-free head,0.08,0.4484,56.41,67.33
+YOLOv10n,NMS-free head,0.09,0.463,55.3,59.11
+YOLOv10n,NMS-free head,0.1,0.4749,54.18,52.33
+YOLOv10n,NMS-free head,0.11,0.4847,53.1,46.69
+YOLOv10n,NMS-free head,0.12,0.4935,52.0,41.53
+YOLOv10n,NMS-free head,0.13,0.5006,51.09,37.5
+YOLOv10n,NMS-free head,0.14,0.5071,50.21,33.82
+YOLOv10n,NMS-free head,0.15,0.512,49.38,30.77
+YOLOv10n,NMS-free head,0.16,0.5162,48.52,27.93
+YOLOv10n,NMS-free head,0.17,0.5188,47.63,25.44
+YOLOv10n,NMS-free head,0.18,0.5212,46.89,23.39
+YOLOv10n,NMS-free head,0.19,0.5234,46.16,21.39
+YOLOv10n,NMS-free head,0.2,0.5247,45.4,19.56
+YOLOv10n,NMS-free head,0.21,0.5251,44.64,17.96
+YOLOv10n,NMS-free head,0.22,0.5242,43.81,16.51
+YOLOv10n,NMS-free head,0.23,0.5229,43.04,15.27
+YOLOv10n,NMS-free head,0.24,0.5219,42.33,14.08
+YOLOv10n,NMS-free head,0.25,0.5203,41.64,13.02
+YOLOv10n,NMS-free head,0.26,0.5186,40.95,12.0
+YOLOv10n,NMS-free head,0.27,0.5174,40.42,11.19
+YOLOv10n,NMS-free head,0.28,0.5151,39.76,10.34
+YOLOv10n,NMS-free head,0.29,0.5122,39.15,9.7
+YOLOv10n,NMS-free head,0.3,0.5093,38.54,9.05
+YOLOv10n,NMS-free head,0.31,0.5069,37.99,8.43
+YOLOv10n,NMS-free head,0.32,0.5039,37.44,7.89
+YOLOv10n,NMS-free head,0.33,0.5,36.77,7.29
+YOLOv10n,NMS-free head,0.34,0.4962,36.16,6.8
+YOLOv10n,NMS-free head,0.35,0.4929,35.67,6.42
+YOLOv10n,NMS-free head,0.36,0.4888,35.08,5.96
+YOLOv10n,NMS-free head,0.37,0.4851,34.57,5.63
+YOLOv10n,NMS-free head,0.38,0.4801,33.95,5.27
+YOLOv10n,NMS-free head,0.39,0.4756,33.38,4.95
+YOLOv10n,NMS-free head,0.4,0.4693,32.66,4.61
+YOLOv10n,NMS-free head,0.41,0.4648,32.16,4.39
+YOLOv10n,NMS-free head,0.42,0.4604,31.67,4.17
+YOLOv10n,NMS-free head,0.43,0.4563,31.2,3.93
+YOLOv10n,NMS-free head,0.44,0.4515,30.65,3.63
+YOLOv10n,NMS-free head,0.45,0.4465,30.12,3.41
+YOLOv10n,NMS-free head,0.46,0.4419,29.66,3.22
+YOLOv10n,NMS-free head,0.47,0.4378,29.23,3.05
+YOLOv10n,NMS-free head,0.48,0.4332,28.78,2.89
+YOLOv10n,NMS-free head,0.49,0.4282,28.29,2.71
+YOLOv10n,NMS-free head,0.5,0.4231,27.81,2.58
+YOLOv10n,NMS-free head,0.51,0.4162,27.18,2.43
+YOLOv10n,NMS-free head,0.52,0.4115,26.73,2.27
+YOLOv10n,NMS-free head,0.53,0.4065,26.28,2.12
+YOLOv10n,NMS-free head,0.54,0.4009,25.78,2.0
+YOLOv10n,NMS-free head,0.55,0.3956,25.32,1.91
+YOLOv10n,NMS-free head,0.56,0.3907,24.9,1.82
+YOLOv10n,NMS-free head,0.57,0.3848,24.4,1.71
+YOLOv10n,NMS-free head,0.58,0.3793,23.95,1.65
+YOLOv10n,NMS-free head,0.59,0.3747,23.56,1.57
+YOLOv10n,NMS-free head,0.6,0.3695,23.14,1.47
+YOLOv10n,NMS-free head,0.61,0.3627,22.58,1.39
+YOLOv10n,NMS-free head,0.62,0.3574,22.17,1.32
+YOLOv10n,NMS-free head,0.63,0.3517,21.71,1.23
+YOLOv10n,NMS-free head,0.64,0.3468,21.32,1.16
+YOLOv10n,NMS-free head,0.65,0.3408,20.86,1.11
+YOLOv10n,NMS-free head,0.66,0.3356,20.46,1.06
+YOLOv10n,NMS-free head,0.67,0.33,20.04,0.99
+YOLOv10n,NMS-free head,0.68,0.3233,19.54,0.95
+YOLOv10n,NMS-free head,0.69,0.3181,19.15,0.9
+YOLOv10n,NMS-free head,0.7,0.3118,18.69,0.84
+YOLOv10n,"NMS-free head, duplicate suppression",0.05,0.4433,58.6,74.84
+YOLOv10n,"NMS-free head, duplicate suppression",0.06,0.4626,57.37,64.12
+YOLOv10n,"NMS-free head, duplicate suppression",0.07,0.4794,56.19,55.33
+YOLOv10n,"NMS-free head, duplicate suppression",0.08,0.4929,55.05,48.34
+YOLOv10n,"NMS-free head, duplicate suppression",0.09,0.5037,54.04,42.8
+YOLOv10n,"NMS-free head, duplicate suppression",0.1,0.5119,53.01,38.25
+YOLOv10n,"NMS-free head, duplicate suppression",0.11,0.5191,52.03,34.25
+YOLOv10n,"NMS-free head, duplicate suppression",0.12,0.5252,51.04,30.66
+YOLOv10n,"NMS-free head, duplicate suppression",0.13,0.5295,50.21,27.9
+YOLOv10n,"NMS-free head, duplicate suppression",0.14,0.5332,49.41,25.4
+YOLOv10n,"NMS-free head, duplicate suppression",0.15,0.536,48.65,23.26
+YOLOv10n,"NMS-free head, duplicate suppression",0.16,0.5378,47.86,21.3
+YOLOv10n,"NMS-free head, duplicate suppression",0.17,0.5382,47.02,19.59
+YOLOv10n,"NMS-free head, duplicate suppression",0.18,0.539,46.35,18.12
+YOLOv10n,"NMS-free head, duplicate suppression",0.19,0.5394,45.65,16.7
+YOLOv10n,"NMS-free head, duplicate suppression",0.2,0.5393,44.93,15.35
+YOLOv10n,"NMS-free head, duplicate suppression",0.21,0.5384,44.25,14.22
+YOLOv10n,"NMS-free head, duplicate suppression",0.22,0.5362,43.46,13.2
+YOLOv10n,"NMS-free head, duplicate suppression",0.23,0.5337,42.74,12.32
+YOLOv10n,"NMS-free head, duplicate suppression",0.24,0.5316,42.06,11.44
+YOLOv10n,"NMS-free head, duplicate suppression",0.25,0.5289,41.39,10.69
+YOLOv10n,"NMS-free head, duplicate suppression",0.26,0.5265,40.75,9.93
+YOLOv10n,"NMS-free head, duplicate suppression",0.27,0.5244,40.23,9.34
+YOLOv10n,"NMS-free head, duplicate suppression",0.28,0.5212,39.59,8.72
+YOLOv10n,"NMS-free head, duplicate suppression",0.29,0.5178,39.0,8.23
+YOLOv10n,"NMS-free head, duplicate suppression",0.3,0.5144,38.41,7.73
+YOLOv10n,"NMS-free head, duplicate suppression",0.31,0.5116,37.88,7.21
+YOLOv10n,"NMS-free head, duplicate suppression",0.32,0.5084,37.35,6.77
+YOLOv10n,"NMS-free head, duplicate suppression",0.33,0.504,36.69,6.28
+YOLOv10n,"NMS-free head, duplicate suppression",0.34,0.4998,36.09,5.9
+YOLOv10n,"NMS-free head, duplicate suppression",0.35,0.4962,35.61,5.6
+YOLOv10n,"NMS-free head, duplicate suppression",0.36,0.4919,35.03,5.24
+YOLOv10n,"NMS-free head, duplicate suppression",0.37,0.4878,34.53,4.98
+YOLOv10n,"NMS-free head, duplicate suppression",0.38,0.4825,33.91,4.71
+YOLOv10n,"NMS-free head, duplicate suppression",0.39,0.4776,33.34,4.45
+YOLOv10n,"NMS-free head, duplicate suppression",0.4,0.471,32.62,4.17
+YOLOv10n,"NMS-free head, duplicate suppression",0.41,0.4664,32.12,3.98
+YOLOv10n,"NMS-free head, duplicate suppression",0.42,0.4619,31.64,3.78
+YOLOv10n,"NMS-free head, duplicate suppression",0.43,0.4576,31.17,3.58
+YOLOv10n,"NMS-free head, duplicate suppression",0.44,0.4526,30.63,3.32
+YOLOv10n,"NMS-free head, duplicate suppression",0.45,0.4475,30.1,3.14
+YOLOv10n,"NMS-free head, duplicate suppression",0.46,0.4428,29.64,2.99
+YOLOv10n,"NMS-free head, duplicate suppression",0.47,0.4386,29.22,2.83
+YOLOv10n,"NMS-free head, duplicate suppression",0.48,0.434,28.77,2.69
+YOLOv10n,"NMS-free head, duplicate suppression",0.49,0.4289,28.27,2.53
+YOLOv10n,"NMS-free head, duplicate suppression",0.5,0.4237,27.8,2.42
+YOLOv10n,"NMS-free head, duplicate suppression",0.51,0.4168,27.17,2.28
+YOLOv10n,"NMS-free head, duplicate suppression",0.52,0.412,26.72,2.14
+YOLOv10n,"NMS-free head, duplicate suppression",0.53,0.4069,26.27,2.01
+YOLOv10n,"NMS-free head, duplicate suppression",0.54,0.4013,25.77,1.89
+YOLOv10n,"NMS-free head, duplicate suppression",0.55,0.3959,25.32,1.81
+YOLOv10n,"NMS-free head, duplicate suppression",0.56,0.391,24.89,1.73
+YOLOv10n,"NMS-free head, duplicate suppression",0.57,0.3851,24.39,1.64
+YOLOv10n,"NMS-free head, duplicate suppression",0.58,0.3795,23.94,1.57
+YOLOv10n,"NMS-free head, duplicate suppression",0.59,0.3749,23.56,1.5
+YOLOv10n,"NMS-free head, duplicate suppression",0.6,0.3697,23.13,1.41
+YOLOv10n,"NMS-free head, duplicate suppression",0.61,0.3628,22.58,1.33
+YOLOv10n,"NMS-free head, duplicate suppression",0.62,0.3576,22.16,1.27
+YOLOv10n,"NMS-free head, duplicate suppression",0.63,0.3518,21.7,1.18
+YOLOv10n,"NMS-free head, duplicate suppression",0.64,0.3469,21.32,1.12
+YOLOv10n,"NMS-free head, duplicate suppression",0.65,0.3409,20.86,1.07
+YOLOv10n,"NMS-free head, duplicate suppression",0.66,0.3356,20.46,1.03
+YOLOv10n,"NMS-free head, duplicate suppression",0.67,0.3301,20.04,0.97
+YOLOv10n,"NMS-free head, duplicate suppression",0.68,0.3233,19.54,0.93
+YOLOv10n,"NMS-free head, duplicate suppression",0.69,0.3181,19.15,0.88
+YOLOv10n,"NMS-free head, duplicate suppression",0.7,0.3118,18.69,0.83

@@ -1,0 +1,31 @@
+model,imgsz,setting,AP,AP_ignored_regions_not_counted
+YOLO26n,640,"NMS head, multi, IoU 0.45, 300",18.3,18.51
+YOLO26n,640,"NMS head, multi, IoU 0.5, 300",18.33,18.54
+YOLO26n,640,"NMS head, multi, IoU 0.6, 300",18.31,18.52
+YOLO26n,640,"NMS head, multi, IoU 0.7, 300",18.22,18.43
+YOLO26n,640,"NMS head, multi, IoU 0.8, 300",17.72,17.9
+YOLO26n,640,"NMS head, single, IoU 0.45, 300",17.1,17.26
+YOLO26n,640,"NMS head, single, IoU 0.5, 300",17.14,17.31
+YOLO26n,640,"NMS head, single, IoU 0.6, 300",17.18,17.35
+YOLO26n,640,"NMS head, single, IoU 0.7, 300",17.14,17.32
+YOLO26n,640,"NMS head, single, IoU 0.8, 300",16.81,16.97
+YOLO26n,640,"NMS head, multi, IoU 0.7, 500",18.44,18.66
+YOLO26n,640,"NMS head, single, IoU 0.7, 500",17.25,17.43
+YOLO26n,640,"NMS-free, multi, 300",17.55,17.77
+YOLO26n,640,"NMS-free, multi, 500",17.85,18.1
+YOLO26n,640,"NMS-free, single, 300",15.96,16.14
+YOLOv10n,640,"NMS head, multi, IoU 0.45, 300",18.7,18.9
+YOLOv10n,640,"NMS head, multi, IoU 0.5, 300",18.7,18.91
+YOLOv10n,640,"NMS head, multi, IoU 0.6, 300",18.68,18.88
+YOLOv10n,640,"NMS head, multi, IoU 0.7, 300",18.51,18.71
+YOLOv10n,640,"NMS head, multi, IoU 0.8, 300",18.1,18.28
+YOLOv10n,640,"NMS head, single, IoU 0.45, 300",17.22,17.37
+YOLOv10n,640,"NMS head, single, IoU 0.5, 300",17.26,17.42
+YOLOv10n,640,"NMS head, single, IoU 0.6, 300",17.28,17.43
+YOLOv10n,640,"NMS head, single, IoU 0.7, 300",17.24,17.4
+YOLOv10n,640,"NMS head, single, IoU 0.8, 300",16.97,17.11
+YOLOv10n,640,"NMS head, multi, IoU 0.7, 500",18.79,19.0
+YOLOv10n,640,"NMS head, single, IoU 0.7, 500",17.34,17.5
+YOLOv10n,640,"NMS-free, multi, 300",18.14,18.34
+YOLOv10n,640,"NMS-free, multi, 500",18.42,18.65
+YOLOv10n,640,"NMS-free, single, 300",16.42,16.57

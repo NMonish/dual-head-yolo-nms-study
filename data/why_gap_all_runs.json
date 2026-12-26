@@ -1,0 +1,1807 @@
+{
+ "yolo26n_vd10_s640_best": {
+  "runs": 4,
+  "nms_thr": [
+   0.22,
+   0.207,
+   0.233
+  ],
+  "nms_valF1": [
+   0.5474,
+   0.5444,
+   0.5504
+  ],
+  "nms_testF1": [
+   0.4903,
+   0.489,
+   0.4915
+  ],
+  "nms_test_lost": [
+   0.0001,
+   -0.0001,
+   0.0002
+  ],
+  "nms_c25": [
+   17396.5,
+   17216.2623,
+   17576.7377
+  ],
+  "nms_n25": [
+   25043.25,
+   24698.1671,
+   25388.3329
+  ],
+  "nms_tc25": [
+   29449.5,
+   29121.8403,
+   29777.1597
+  ],
+  "free_thr": [
+   0.195,
+   0.1858,
+   0.2042
+  ],
+  "free_valF1": [
+   0.5248,
+   0.5211,
+   0.5285
+  ],
+  "free_testF1": [
+   0.4747,
+   0.4717,
+   0.4777
+  ],
+  "free_test_lost": [
+   0.0006,
+   0.0001,
+   0.001
+  ],
+  "free_c25": [
+   15964.0,
+   15747.702,
+   16180.298
+  ],
+  "free_n25": [
+   22693.75,
+   22281.0061,
+   23106.4939
+  ],
+  "free_tc25": [
+   27403.0,
+   27089.2407,
+   27716.7593
+  ],
+  "clean_thr": [
+   0.1725,
+   0.1573,
+   0.1877
+  ],
+  "clean_valF1": [
+   0.5427,
+   0.54,
+   0.5453
+  ],
+  "clean_testF1": [
+   0.4866,
+   0.4844,
+   0.4888
+  ],
+  "clean_test_lost": [
+   0.0003,
+   0.0,
+   0.0005
+  ],
+  "clean_c25": [
+   15877.25,
+   15656.9463,
+   16097.5537
+  ],
+  "clean_n25": [
+   21343.0,
+   20977.0008,
+   21708.9992
+  ],
+  "clean_tc25": [
+   27301.75,
+   26999.8332,
+   27603.6668
+  ],
+  "val_equalcount_free": [
+   -4.0154,
+   -4.7189,
+   -3.3118
+  ],
+  "val_equalcount_clean": [
+   -1.0692,
+   -1.5099,
+   -0.6284
+  ],
+  "val_same25": [
+   -8.2345,
+   -9.0007,
+   -7.4683
+  ],
+  "val_copies_pct25": [
+   5.9505,
+   5.1339,
+   6.7671
+  ],
+  "test_equalcount_free": [
+   -3.0948,
+   -3.5522,
+   -2.6375
+  ],
+  "test_equalcount_clean": [
+   -0.8523,
+   -1.1687,
+   -0.5358
+  ],
+  "test_same25": [
+   -6.9491,
+   -7.3018,
+   -6.5964
+  ],
+  "test_copies_pct25": [
+   4.6316,
+   3.9924,
+   5.2708
+  ],
+  "valF1_free_minus_nms": [
+   -0.0226,
+   -0.0259,
+   -0.0193
+  ],
+  "valF1_clean_minus_nms": [
+   -0.0047,
+   -0.0069,
+   -0.0026
+  ],
+  "val_recovered_pct": 79.2,
+  "val_class_gap": {
+   "pedestrian": -0.18,
+   "people": -0.03,
+   "bicycle": 0.04,
+   "car": -0.78,
+   "van": -1.01,
+   "truck": -0.78,
+   "tricycle": -0.58,
+   "awning-tricycle": -0.47,
+   "bus": -1.34,
+   "motor": -0.82
+  },
+  "val_class_neg": {
+   "pedestrian": 4,
+   "people": 3,
+   "bicycle": 1,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 4,
+   "awning-tricycle": 3,
+   "bus": 4,
+   "motor": 4
+  },
+  "val_bus_share_pct": 22.5,
+  "testF1_free_minus_nms": [
+   -0.0156,
+   -0.0193,
+   -0.0119
+  ],
+  "testF1_clean_minus_nms": [
+   -0.0037,
+   -0.0065,
+   -0.0009
+  ],
+  "test_recovered_pct": 76.3,
+  "test_class_gap": {
+   "pedestrian": -0.29,
+   "people": 0.39,
+   "bicycle": -0.16,
+   "car": -0.69,
+   "van": -0.78,
+   "truck": -1.27,
+   "tricycle": -1.22,
+   "awning-tricycle": -0.54,
+   "bus": -1.32,
+   "motor": -0.38
+  },
+  "test_class_neg": {
+   "pedestrian": 4,
+   "people": 0,
+   "bicycle": 3,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 4,
+   "awning-tricycle": 3,
+   "bus": 4,
+   "motor": 4
+  },
+  "test_bus_share_pct": 21.1
+ },
+ "yolo26s_vd10_s640_best": {
+  "runs": 3,
+  "nms_thr": [
+   0.26,
+   0.26,
+   0.26
+  ],
+  "nms_valF1": [
+   0.5976,
+   0.5902,
+   0.6049
+  ],
+  "nms_testF1": [
+   0.5389,
+   0.5342,
+   0.5435
+  ],
+  "nms_test_lost": [
+   0.0003,
+   0.0001,
+   0.0005
+  ],
+  "nms_c25": [
+   20322.3333,
+   19972.5589,
+   20672.1078
+  ],
+  "nms_n25": [
+   29287.6667,
+   28701.3611,
+   29873.9722
+  ],
+  "nms_tc25": [
+   34152.3333,
+   33611.0991,
+   34693.5676
+  ],
+  "free_thr": [
+   0.24,
+   0.2152,
+   0.2648
+  ],
+  "free_valF1": [
+   0.5823,
+   0.5758,
+   0.5888
+  ],
+  "free_testF1": [
+   0.5273,
+   0.5219,
+   0.5327
+  ],
+  "free_test_lost": [
+   0.0002,
+   -0.0004,
+   0.0008
+  ],
+  "free_c25": [
+   19215.3333,
+   18246.1856,
+   20184.4811
+  ],
+  "free_n25": [
+   27327.6667,
+   24947.6495,
+   29707.6838
+  ],
+  "free_tc25": [
+   32557.0,
+   31092.4684,
+   34021.5316
+  ],
+  "clean_thr": [
+   0.2,
+   0.157,
+   0.243
+  ],
+  "clean_valF1": [
+   0.5951,
+   0.5894,
+   0.6009
+  ],
+  "clean_testF1": [
+   0.5363,
+   0.5334,
+   0.5392
+  ],
+  "clean_test_lost": [
+   0.0001,
+   -0.0004,
+   0.0006
+  ],
+  "clean_c25": [
+   19122.3333,
+   18160.765,
+   20083.9017
+  ],
+  "clean_n25": [
+   25953.6667,
+   23880.851,
+   28026.4823
+  ],
+  "clean_tc25": [
+   32433.3333,
+   31029.0902,
+   33837.5764
+  ],
+  "val_equalcount_free": [
+   -2.5902,
+   -3.1937,
+   -1.9866
+  ],
+  "val_equalcount_clean": [
+   -0.4352,
+   -0.7831,
+   -0.0872
+  ],
+  "val_same25": [
+   -5.4521,
+   -8.8345,
+   -2.0697
+  ],
+  "val_copies_pct25": [
+   5.0213,
+   4.2244,
+   5.8183
+  ],
+  "test_equalcount_free": [
+   -2.1672,
+   -3.0873,
+   -1.2471
+  ],
+  "test_equalcount_clean": [
+   -0.537,
+   -1.4643,
+   0.3904
+  ],
+  "test_same25": [
+   -4.6759,
+   -7.4662,
+   -1.8856
+  ],
+  "test_copies_pct25": [
+   3.9727,
+   3.2645,
+   4.6809
+  ],
+  "valF1_free_minus_nms": [
+   -0.0153,
+   -0.0196,
+   -0.0109
+  ],
+  "valF1_clean_minus_nms": [
+   -0.0025,
+   -0.0044,
+   -0.0006
+  ],
+  "val_recovered_pct": 83.7,
+  "val_class_gap": {
+   "pedestrian": -0.26,
+   "people": 0.07,
+   "bicycle": 0.04,
+   "car": -0.53,
+   "van": -0.87,
+   "truck": -0.66,
+   "tricycle": -0.75,
+   "awning-tricycle": -0.76,
+   "bus": -2.08,
+   "motor": -0.42
+  },
+  "val_class_neg": {
+   "pedestrian": 3,
+   "people": 1,
+   "bicycle": 1,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 3,
+   "awning-tricycle": 3,
+   "bus": 3,
+   "motor": 3
+  },
+  "val_bus_share_pct": 33.4,
+  "testF1_free_minus_nms": [
+   -0.0116,
+   -0.0158,
+   -0.0073
+  ],
+  "testF1_clean_minus_nms": [
+   -0.0026,
+   -0.0064,
+   0.0012
+  ],
+  "test_recovered_pct": 77.6,
+  "test_class_gap": {
+   "pedestrian": -0.19,
+   "people": 0.36,
+   "bicycle": -0.28,
+   "car": -0.49,
+   "van": -0.6,
+   "truck": -1.08,
+   "tricycle": -0.61,
+   "awning-tricycle": -0.42,
+   "bus": -1.35,
+   "motor": -0.47
+  },
+  "test_class_neg": {
+   "pedestrian": 3,
+   "people": 0,
+   "bicycle": 3,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 3,
+   "awning-tricycle": 3,
+   "bus": 3,
+   "motor": 3
+  },
+  "test_bus_share_pct": 26.4
+ },
+ "yolov10n_vd10_s640_best": {
+  "runs": 4,
+  "nms_thr": [
+   0.2275,
+   0.2123,
+   0.2427
+  ],
+  "nms_valF1": [
+   0.5416,
+   0.5379,
+   0.5454
+  ],
+  "nms_testF1": [
+   0.487,
+   0.4826,
+   0.4913
+  ],
+  "nms_test_lost": [
+   0.0,
+   -0.0001,
+   0.0001
+  ],
+  "nms_c25": [
+   17167.5,
+   17055.4088,
+   17279.5912
+  ],
+  "nms_n25": [
+   24798.0,
+   24724.5953,
+   24871.4047
+  ],
+  "nms_tc25": [
+   29436.0,
+   29043.2453,
+   29828.7547
+  ],
+  "free_thr": [
+   0.2075,
+   0.1995,
+   0.2155
+  ],
+  "free_valF1": [
+   0.525,
+   0.5223,
+   0.5277
+  ],
+  "free_testF1": [
+   0.4748,
+   0.471,
+   0.4786
+  ],
+  "free_test_lost": [
+   0.0002,
+   -0.0002,
+   0.0007
+  ],
+  "free_c25": [
+   16115.25,
+   15954.3498,
+   16276.1502
+  ],
+  "free_n25": [
+   23135.25,
+   22487.1297,
+   23783.3703
+  ],
+  "free_tc25": [
+   27945.5,
+   27700.2158,
+   28190.7842
+  ],
+  "clean_thr": [
+   0.1875,
+   0.1723,
+   0.2027
+  ],
+  "clean_valF1": [
+   0.5399,
+   0.5373,
+   0.5425
+  ],
+  "clean_testF1": [
+   0.4839,
+   0.4802,
+   0.4876
+  ],
+  "clean_test_lost": [
+   0.0003,
+   -0.0002,
+   0.0007
+  ],
+  "clean_c25": [
+   16019.5,
+   15866.9271,
+   16172.0729
+  ],
+  "clean_n25": [
+   21792.25,
+   21299.1557,
+   22285.3443
+  ],
+  "clean_tc25": [
+   27810.5,
+   27564.2066,
+   28056.7934
+  ],
+  "val_equalcount_free": [
+   -3.1282,
+   -3.608,
+   -2.6483
+  ],
+  "val_equalcount_clean": [
+   -0.4557,
+   -0.8629,
+   -0.0484
+  ],
+  "val_same25": [
+   -6.1265,
+   -7.646,
+   -4.607
+  ],
+  "val_copies_pct25": [
+   5.8007,
+   5.2734,
+   6.3281
+  ],
+  "test_equalcount_free": [
+   -2.4828,
+   -2.8507,
+   -2.1149
+  ],
+  "test_equalcount_clean": [
+   -0.6257,
+   -0.8918,
+   -0.3596
+  ],
+  "test_same25": [
+   -5.0614,
+   -5.7373,
+   -4.3855
+  ],
+  "test_copies_pct25": [
+   4.6532,
+   4.3517,
+   4.9547
+  ],
+  "valF1_free_minus_nms": [
+   -0.0167,
+   -0.019,
+   -0.0143
+  ],
+  "valF1_clean_minus_nms": [
+   -0.0017,
+   -0.0041,
+   0.0006
+  ],
+  "val_recovered_pct": 89.8,
+  "val_class_gap": {
+   "pedestrian": -0.12,
+   "people": 0.41,
+   "bicycle": 0.18,
+   "car": -0.49,
+   "van": -0.85,
+   "truck": -0.97,
+   "tricycle": -0.76,
+   "awning-tricycle": -0.3,
+   "bus": -1.02,
+   "motor": -0.19
+  },
+  "val_class_neg": {
+   "pedestrian": 3,
+   "people": 0,
+   "bicycle": 0,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 4,
+   "awning-tricycle": 3,
+   "bus": 4,
+   "motor": 4
+  },
+  "val_bus_share_pct": 24.9,
+  "testF1_free_minus_nms": [
+   -0.0122,
+   -0.0143,
+   -0.0101
+  ],
+  "testF1_clean_minus_nms": [
+   -0.0031,
+   -0.0045,
+   -0.0017
+  ],
+  "test_recovered_pct": 74.6,
+  "test_class_gap": {
+   "pedestrian": -0.05,
+   "people": 0.62,
+   "bicycle": 0.01,
+   "car": -0.45,
+   "van": -0.54,
+   "truck": -1.16,
+   "tricycle": -0.55,
+   "awning-tricycle": -0.15,
+   "bus": -1.68,
+   "motor": -0.11
+  },
+  "test_class_neg": {
+   "pedestrian": 3,
+   "people": 0,
+   "bicycle": 1,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 4,
+   "awning-tricycle": 2,
+   "bus": 4,
+   "motor": 3
+  },
+  "test_bus_share_pct": 41.2
+ },
+ "yolo26n_vd10_i960_s960_best": {
+  "runs": 3,
+  "nms_thr": [
+   0.2433,
+   0.2054,
+   0.2813
+  ],
+  "nms_valF1": [
+   0.6225,
+   0.6219,
+   0.6231
+  ],
+  "nms_testF1": [
+   0.56,
+   0.5585,
+   0.5615
+  ],
+  "nms_test_lost": [
+   0.0002,
+   -0.0007,
+   0.0011
+  ],
+  "nms_c25": [
+   21405.0,
+   21276.7013,
+   21533.2987
+  ],
+  "nms_n25": [
+   30045.0,
+   29570.8037,
+   30519.1963
+  ],
+  "nms_tc25": [
+   35986.0,
+   35854.0491,
+   36117.9509
+  ],
+  "free_thr": [
+   0.2333,
+   0.219,
+   0.2477
+  ],
+  "free_valF1": [
+   0.599,
+   0.5974,
+   0.6007
+  ],
+  "free_testF1": [
+   0.5422,
+   0.5387,
+   0.5457
+  ],
+  "free_test_lost": [
+   0.0004,
+   -0.0003,
+   0.001
+  ],
+  "free_c25": [
+   19827.6667,
+   19616.4784,
+   20038.8549
+  ],
+  "free_n25": [
+   27660.6667,
+   27110.7555,
+   28210.5778
+  ],
+  "free_tc25": [
+   33771.0,
+   33304.0832,
+   34237.9168
+  ],
+  "clean_thr": [
+   0.19,
+   0.19,
+   0.19
+  ],
+  "clean_valF1": [
+   0.6176,
+   0.6164,
+   0.6188
+  ],
+  "clean_testF1": [
+   0.5555,
+   0.5542,
+   0.5568
+  ],
+  "clean_test_lost": [
+   0.0002,
+   -0.0007,
+   0.0011
+  ],
+  "clean_c25": [
+   19721.0,
+   19516.5132,
+   19925.4868
+  ],
+  "clean_n25": [
+   25964.3333,
+   25441.6689,
+   26486.9978
+  ],
+  "clean_tc25": [
+   33637.3333,
+   33166.341,
+   34108.3257
+  ],
+  "val_equalcount_free": [
+   -3.7518,
+   -4.1178,
+   -3.3858
+  ],
+  "val_equalcount_clean": [
+   -0.7843,
+   -1.1374,
+   -0.4312
+  ],
+  "val_same25": [
+   -7.3687,
+   -8.4198,
+   -6.3176
+  ],
+  "val_copies_pct25": [
+   6.1321,
+   5.1285,
+   7.1358
+  ],
+  "test_equalcount_free": [
+   -3.1127,
+   -3.7353,
+   -2.4902
+  ],
+  "test_equalcount_clean": [
+   -0.8772,
+   -1.3015,
+   -0.453
+  ],
+  "test_same25": [
+   -6.1555,
+   -7.1195,
+   -5.1915
+  ],
+  "test_copies_pct25": [
+   4.713,
+   3.7602,
+   5.6659
+  ],
+  "valF1_free_minus_nms": [
+   -0.0234,
+   -0.0257,
+   -0.0212
+  ],
+  "valF1_clean_minus_nms": [
+   -0.0049,
+   -0.0065,
+   -0.0032
+  ],
+  "val_recovered_pct": 79.1,
+  "val_class_gap": {
+   "pedestrian": -0.6,
+   "people": -0.25,
+   "bicycle": -0.61,
+   "car": -0.79,
+   "van": -1.14,
+   "truck": -1.85,
+   "tricycle": -1.01,
+   "awning-tricycle": -0.64,
+   "bus": -1.02,
+   "motor": -1.5
+  },
+  "val_class_neg": {
+   "pedestrian": 3,
+   "people": 3,
+   "bicycle": 3,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 3,
+   "awning-tricycle": 3,
+   "bus": 3,
+   "motor": 3
+  },
+  "val_bus_share_pct": 10.8,
+  "testF1_free_minus_nms": [
+   -0.0178,
+   -0.0223,
+   -0.0132
+  ],
+  "testF1_clean_minus_nms": [
+   -0.0045,
+   -0.0073,
+   -0.0017
+  ],
+  "test_recovered_pct": 74.7,
+  "test_class_gap": {
+   "pedestrian": -0.21,
+   "people": 0.17,
+   "bicycle": -0.35,
+   "car": -0.64,
+   "van": -0.85,
+   "truck": -1.44,
+   "tricycle": -0.89,
+   "awning-tricycle": -0.87,
+   "bus": -1.21,
+   "motor": -0.75
+  },
+  "test_class_neg": {
+   "pedestrian": 3,
+   "people": 0,
+   "bicycle": 3,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 3,
+   "awning-tricycle": 3,
+   "bus": 3,
+   "motor": 3
+  },
+  "test_bus_share_pct": 17.2
+ },
+ "yolo26n_vd10_s640_last": {
+  "runs": 4,
+  "nms_thr": [
+   0.2325,
+   0.2245,
+   0.2405
+  ],
+  "nms_valF1": [
+   0.5474,
+   0.5451,
+   0.5496
+  ],
+  "nms_testF1": [
+   0.4864,
+   0.4845,
+   0.4882
+  ],
+  "nms_test_lost": [
+   0.0002,
+   -0.0001,
+   0.0004
+  ],
+  "nms_c25": [
+   17631.25,
+   17530.0796,
+   17732.4204
+  ],
+  "nms_n25": [
+   25753.5,
+   25493.9621,
+   26013.0379
+  ],
+  "nms_tc25": [
+   29485.25,
+   29284.32,
+   29686.18
+  ],
+  "free_thr": [
+   0.2125,
+   0.1973,
+   0.2277
+  ],
+  "free_valF1": [
+   0.5283,
+   0.5259,
+   0.5307
+  ],
+  "free_testF1": [
+   0.4721,
+   0.4705,
+   0.4736
+  ],
+  "free_test_lost": [
+   0.0003,
+   -0.0,
+   0.0007
+  ],
+  "free_c25": [
+   16285.5,
+   16159.2016,
+   16411.7984
+  ],
+  "free_n25": [
+   23368.0,
+   23091.5228,
+   23644.4772
+  ],
+  "free_tc25": [
+   27461.25,
+   27320.8906,
+   27601.6094
+  ],
+  "clean_thr": [
+   0.18,
+   0.167,
+   0.193
+  ],
+  "clean_valF1": [
+   0.5446,
+   0.543,
+   0.5461
+  ],
+  "clean_testF1": [
+   0.4829,
+   0.4811,
+   0.4846
+  ],
+  "clean_test_lost": [
+   0.0002,
+   -0.0002,
+   0.0006
+  ],
+  "clean_c25": [
+   16194.0,
+   16082.5921,
+   16305.4079
+  ],
+  "clean_n25": [
+   22009.25,
+   21768.9568,
+   22249.5432
+  ],
+  "clean_tc25": [
+   27356.5,
+   27221.4086,
+   27491.5914
+  ],
+  "val_equalcount_free": [
+   -3.4485,
+   -3.5979,
+   -3.299
+  ],
+  "val_equalcount_clean": [
+   -0.7149,
+   -0.8424,
+   -0.5874
+  ],
+  "val_same25": [
+   -7.633,
+   -7.9312,
+   -7.3348
+  ],
+  "val_copies_pct25": [
+   5.8143,
+   5.6738,
+   5.9548
+  ],
+  "test_equalcount_free": [
+   -2.8717,
+   -3.0177,
+   -2.7258
+  ],
+  "test_equalcount_clean": [
+   -0.7828,
+   -0.9003,
+   -0.6654
+  ],
+  "test_same25": [
+   -6.864,
+   -7.1992,
+   -6.5288
+  ],
+  "test_copies_pct25": [
+   4.477,
+   4.274,
+   4.6801
+  ],
+  "valF1_free_minus_nms": [
+   -0.0191,
+   -0.0194,
+   -0.0188
+  ],
+  "valF1_clean_minus_nms": [
+   -0.0028,
+   -0.0036,
+   -0.0021
+  ],
+  "val_recovered_pct": 85.3,
+  "val_class_gap": {
+   "pedestrian": -0.16,
+   "people": 0.06,
+   "bicycle": -0.14,
+   "car": -0.63,
+   "van": -0.84,
+   "truck": -0.39,
+   "tricycle": -0.69,
+   "awning-tricycle": -0.65,
+   "bus": -0.88,
+   "motor": -0.66
+  },
+  "val_class_neg": {
+   "pedestrian": 4,
+   "people": 0,
+   "bicycle": 3,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 4,
+   "awning-tricycle": 4,
+   "bus": 4,
+   "motor": 4
+  },
+  "val_bus_share_pct": 17.6,
+  "testF1_free_minus_nms": [
+   -0.0143,
+   -0.0149,
+   -0.0137
+  ],
+  "testF1_clean_minus_nms": [
+   -0.0035,
+   -0.004,
+   -0.003
+  ],
+  "test_recovered_pct": 75.5,
+  "test_class_gap": {
+   "pedestrian": -0.2,
+   "people": 0.26,
+   "bicycle": -0.01,
+   "car": -0.51,
+   "van": -0.59,
+   "truck": -1.12,
+   "tricycle": -1.2,
+   "awning-tricycle": -0.35,
+   "bus": -1.19,
+   "motor": -0.37
+  },
+  "test_class_neg": {
+   "pedestrian": 4,
+   "people": 0,
+   "bicycle": 3,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 4,
+   "awning-tricycle": 4,
+   "bus": 4,
+   "motor": 4
+  },
+  "test_bus_share_pct": 22.5
+ },
+ "yolo26s_vd10_s640_last": {
+  "runs": 3,
+  "nms_thr": [
+   0.2767,
+   0.225,
+   0.3284
+  ],
+  "nms_valF1": [
+   0.5957,
+   0.5945,
+   0.597
+  ],
+  "nms_testF1": [
+   0.5356,
+   0.53,
+   0.5413
+  ],
+  "nms_test_lost": [
+   0.0005,
+   -0.0011,
+   0.0021
+  ],
+  "nms_c25": [
+   20554.6667,
+   20459.0815,
+   20650.2518
+  ],
+  "nms_n25": [
+   30296.3333,
+   30089.6649,
+   30503.0018
+  ],
+  "nms_tc25": [
+   33986.6667,
+   33790.8237,
+   34182.5096
+  ],
+  "free_thr": [
+   0.25,
+   0.2252,
+   0.2748
+  ],
+  "free_valF1": [
+   0.5834,
+   0.5809,
+   0.586
+  ],
+  "free_testF1": [
+   0.5266,
+   0.5225,
+   0.5307
+  ],
+  "free_test_lost": [
+   0.0,
+   -0.0,
+   0.0001
+  ],
+  "free_c25": [
+   19645.0,
+   19498.5504,
+   19791.4496
+  ],
+  "free_n25": [
+   28595.0,
+   28073.7683,
+   29116.2317
+  ],
+  "free_tc25": [
+   32637.6667,
+   32371.7806,
+   32903.5528
+  ],
+  "clean_thr": [
+   0.22,
+   0.1952,
+   0.2448
+  ],
+  "clean_valF1": [
+   0.5937,
+   0.5918,
+   0.5956
+  ],
+  "clean_testF1": [
+   0.5333,
+   0.5294,
+   0.5372
+  ],
+  "clean_test_lost": [
+   0.0005,
+   -0.0006,
+   0.0016
+  ],
+  "clean_c25": [
+   19529.6667,
+   19388.8169,
+   19670.5164
+  ],
+  "clean_n25": [
+   27194.3333,
+   26763.8517,
+   27624.815
+  ],
+  "clean_tc25": [
+   32488.3333,
+   32252.2515,
+   32724.4152
+  ],
+  "val_equalcount_free": [
+   -2.2009,
+   -2.5523,
+   -1.8495
+  ],
+  "val_equalcount_clean": [
+   -0.3282,
+   -0.8283,
+   0.1718
+  ],
+  "val_same25": [
+   -4.4257,
+   -4.7248,
+   -4.1267
+  ],
+  "val_copies_pct25": [
+   4.8976,
+   4.2585,
+   5.5367
+  ],
+  "test_equalcount_free": [
+   -1.828,
+   -1.8903,
+   -1.7657
+  ],
+  "test_equalcount_clean": [
+   -0.4254,
+   -0.6032,
+   -0.2476
+  ],
+  "test_same25": [
+   -3.9693,
+   -4.3444,
+   -3.5942
+  ],
+  "test_copies_pct25": [
+   3.8458,
+   3.5554,
+   4.1363
+  ],
+  "valF1_free_minus_nms": [
+   -0.0123,
+   -0.0146,
+   -0.0099
+  ],
+  "valF1_clean_minus_nms": [
+   -0.002,
+   -0.0051,
+   0.001
+  ],
+  "val_recovered_pct": 83.7,
+  "val_class_gap": {
+   "pedestrian": -0.17,
+   "people": 0.37,
+   "bicycle": 0.05,
+   "car": -0.36,
+   "van": -0.66,
+   "truck": -0.58,
+   "tricycle": -0.62,
+   "awning-tricycle": -0.81,
+   "bus": -1.85,
+   "motor": -0.14
+  },
+  "val_class_neg": {
+   "pedestrian": 3,
+   "people": 0,
+   "bicycle": 1,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 3,
+   "awning-tricycle": 3,
+   "bus": 3,
+   "motor": 3
+  },
+  "val_bus_share_pct": 38.6,
+  "testF1_free_minus_nms": [
+   -0.0091,
+   -0.0112,
+   -0.0069
+  ],
+  "testF1_clean_minus_nms": [
+   -0.0023,
+   -0.0041,
+   -0.0005
+  ],
+  "test_recovered_pct": 74.7,
+  "test_class_gap": {
+   "pedestrian": -0.02,
+   "people": 0.68,
+   "bicycle": -0.31,
+   "car": -0.25,
+   "van": -0.58,
+   "truck": -1.2,
+   "tricycle": -0.67,
+   "awning-tricycle": 0.06,
+   "bus": -1.49,
+   "motor": -0.3
+  },
+  "test_class_neg": {
+   "pedestrian": 2,
+   "people": 0,
+   "bicycle": 3,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 3,
+   "awning-tricycle": 0,
+   "bus": 3,
+   "motor": 3
+  },
+  "test_bus_share_pct": 36.5
+ },
+ "yolov10n_vd10_s640_last": {
+  "runs": 4,
+  "nms_thr": [
+   0.2325,
+   0.2053,
+   0.2597
+  ],
+  "nms_valF1": [
+   0.5418,
+   0.5407,
+   0.5429
+  ],
+  "nms_testF1": [
+   0.4842,
+   0.4817,
+   0.4867
+  ],
+  "nms_test_lost": [
+   0.0004,
+   -0.0007,
+   0.0016
+  ],
+  "nms_c25": [
+   17482.75,
+   17424.7657,
+   17540.7343
+  ],
+  "nms_n25": [
+   25822.0,
+   25599.1426,
+   26044.8574
+  ],
+  "nms_tc25": [
+   29559.5,
+   29192.3833,
+   29926.6167
+  ],
+  "free_thr": [
+   0.2175,
+   0.2023,
+   0.2327
+  ],
+  "free_valF1": [
+   0.5284,
+   0.5263,
+   0.5304
+  ],
+  "free_testF1": [
+   0.474,
+   0.4696,
+   0.4784
+  ],
+  "free_test_lost": [
+   0.0002,
+   -0.0003,
+   0.0007
+  ],
+  "free_c25": [
+   16462.75,
+   16422.6186,
+   16502.8814
+  ],
+  "free_n25": [
+   23947.25,
+   23627.8184,
+   24266.6816
+  ],
+  "free_tc25": [
+   28075.0,
+   27577.7571,
+   28572.2429
+  ],
+  "clean_thr": [
+   0.185,
+   0.1758,
+   0.1942
+  ],
+  "clean_valF1": [
+   0.5419,
+   0.54,
+   0.5438
+  ],
+  "clean_testF1": [
+   0.4827,
+   0.4785,
+   0.4868
+  ],
+  "clean_test_lost": [
+   0.0002,
+   -0.0002,
+   0.0006
+  ],
+  "clean_c25": [
+   16358.0,
+   16313.8898,
+   16402.1102
+  ],
+  "clean_n25": [
+   22589.5,
+   22350.0717,
+   22828.9283
+  ],
+  "clean_tc25": [
+   27940.0,
+   27449.4282,
+   28430.5718
+  ],
+  "val_equalcount_free": [
+   -2.5075,
+   -2.6896,
+   -2.3253
+  ],
+  "val_equalcount_clean": [
+   -0.1009,
+   -0.2399,
+   0.0382
+  ],
+  "val_same25": [
+   -5.8338,
+   -6.3654,
+   -5.3022
+  ],
+  "val_copies_pct25": [
+   5.6687,
+   5.3976,
+   5.9398
+  ],
+  "test_equalcount_free": [
+   -2.1738,
+   -2.519,
+   -1.8287
+  ],
+  "test_equalcount_clean": [
+   -0.3832,
+   -0.7224,
+   -0.0441
+  ],
+  "test_same25": [
+   -5.0238,
+   -5.6231,
+   -4.4244
+  ],
+  "test_copies_pct25": [
+   4.5143,
+   4.3811,
+   4.6474
+  ],
+  "valF1_free_minus_nms": [
+   -0.0134,
+   -0.0146,
+   -0.0122
+  ],
+  "valF1_clean_minus_nms": [
+   0.0001,
+   -0.0009,
+   0.0011
+  ],
+  "val_recovered_pct": 100.7,
+  "val_class_gap": {
+   "pedestrian": 0.07,
+   "people": 0.6,
+   "bicycle": 0.13,
+   "car": -0.29,
+   "van": -0.51,
+   "truck": -0.73,
+   "tricycle": -0.51,
+   "awning-tricycle": -0.28,
+   "bus": -0.88,
+   "motor": -0.08
+  },
+  "val_class_neg": {
+   "pedestrian": 1,
+   "people": 0,
+   "bicycle": 1,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 4,
+   "awning-tricycle": 4,
+   "bus": 4,
+   "motor": 3
+  },
+  "val_bus_share_pct": 35.4,
+  "testF1_free_minus_nms": [
+   -0.0102,
+   -0.0125,
+   -0.008
+  ],
+  "testF1_clean_minus_nms": [
+   -0.0016,
+   -0.0035,
+   0.0004
+  ],
+  "test_recovered_pct": 84.3,
+  "test_class_gap": {
+   "pedestrian": 0.01,
+   "people": 0.73,
+   "bicycle": 0.03,
+   "car": -0.3,
+   "van": -0.41,
+   "truck": -0.94,
+   "tricycle": -0.27,
+   "awning-tricycle": -0.13,
+   "bus": -1.44,
+   "motor": -0.22
+  },
+  "test_class_neg": {
+   "pedestrian": 2,
+   "people": 0,
+   "bicycle": 1,
+   "car": 4,
+   "van": 4,
+   "truck": 4,
+   "tricycle": 3,
+   "awning-tricycle": 2,
+   "bus": 4,
+   "motor": 4
+  },
+  "test_bus_share_pct": 49.2
+ },
+ "yolo26n_vd10_i960_s960_last": {
+  "runs": 3,
+  "nms_thr": [
+   0.25,
+   0.2252,
+   0.2748
+  ],
+  "nms_valF1": [
+   0.6223,
+   0.6192,
+   0.6254
+  ],
+  "nms_testF1": [
+   0.5556,
+   0.5541,
+   0.557
+  ],
+  "nms_test_lost": [
+   0.0005,
+   -0.0007,
+   0.0017
+  ],
+  "nms_c25": [
+   21565.6667,
+   21317.5768,
+   21813.7566
+  ],
+  "nms_n25": [
+   30566.6667,
+   29951.9532,
+   31181.3802
+  ],
+  "nms_tc25": [
+   35808.3333,
+   35634.9569,
+   35981.7098
+  ],
+  "free_thr": [
+   0.2367,
+   0.2223,
+   0.251
+  ],
+  "free_valF1": [
+   0.6007,
+   0.5991,
+   0.6023
+  ],
+  "free_testF1": [
+   0.5409,
+   0.5395,
+   0.5423
+  ],
+  "free_test_lost": [
+   0.0004,
+   -0.0001,
+   0.0008
+  ],
+  "free_c25": [
+   20082.3333,
+   19804.0616,
+   20360.6051
+  ],
+  "free_n25": [
+   28164.6667,
+   27455.9971,
+   28873.3362
+  ],
+  "free_tc25": [
+   33737.3333,
+   33517.9178,
+   33956.7488
+  ],
+  "clean_thr": [
+   0.1933,
+   0.179,
+   0.2077
+  ],
+  "clean_valF1": [
+   0.6183,
+   0.6171,
+   0.6194
+  ],
+  "clean_testF1": [
+   0.5526,
+   0.5507,
+   0.5544
+  ],
+  "clean_test_lost": [
+   0.0003,
+   -0.0006,
+   0.0011
+  ],
+  "clean_c25": [
+   19981.6667,
+   19723.6979,
+   20239.6354
+  ],
+  "clean_n25": [
+   26536.0,
+   25831.424,
+   27240.576
+  ],
+  "clean_tc25": [
+   33605.0,
+   33385.4064,
+   33824.5936
+  ],
+  "val_equalcount_free": [
+   -3.5048,
+   -4.0259,
+   -2.9838
+  ],
+  "val_equalcount_clean": [
+   -0.6494,
+   -1.0891,
+   -0.2098
+  ],
+  "val_same25": [
+   -6.8782,
+   -7.6647,
+   -6.0916
+  ],
+  "val_copies_pct25": [
+   5.783,
+   5.4797,
+   6.0862
+  ],
+  "test_equalcount_free": [
+   -2.6539,
+   -2.8646,
+   -2.4432
+  ],
+  "test_equalcount_clean": [
+   -0.6322,
+   -0.8416,
+   -0.4229
+  ],
+  "test_same25": [
+   -5.7836,
+   -6.0088,
+   -5.5585
+  ],
+  "test_copies_pct25": [
+   4.3515,
+   4.0025,
+   4.7005
+  ],
+  "valF1_free_minus_nms": [
+   -0.0216,
+   -0.0244,
+   -0.0187
+  ],
+  "valF1_clean_minus_nms": [
+   -0.004,
+   -0.0063,
+   -0.0018
+  ],
+  "val_recovered_pct": 81.5,
+  "val_class_gap": {
+   "pedestrian": -0.43,
+   "people": -0.25,
+   "bicycle": -0.62,
+   "car": -0.57,
+   "van": -0.83,
+   "truck": -1.44,
+   "tricycle": -0.79,
+   "awning-tricycle": -0.57,
+   "bus": -0.66,
+   "motor": -1.36
+  },
+  "val_class_neg": {
+   "pedestrian": 3,
+   "people": 3,
+   "bicycle": 3,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 3,
+   "awning-tricycle": 3,
+   "bus": 3,
+   "motor": 3
+  },
+  "val_bus_share_pct": 8.8,
+  "testF1_free_minus_nms": [
+   -0.0147,
+   -0.0155,
+   -0.0139
+  ],
+  "testF1_clean_minus_nms": [
+   -0.003,
+   -0.0052,
+   -0.0008
+  ],
+  "test_recovered_pct": 79.6,
+  "test_class_gap": {
+   "pedestrian": -0.08,
+   "people": 0.31,
+   "bicycle": -0.48,
+   "car": -0.55,
+   "van": -0.66,
+   "truck": -1.09,
+   "tricycle": -0.18,
+   "awning-tricycle": -0.71,
+   "bus": -1.32,
+   "motor": -0.63
+  },
+  "test_class_neg": {
+   "pedestrian": 3,
+   "people": 0,
+   "bicycle": 3,
+   "car": 3,
+   "van": 3,
+   "truck": 3,
+   "tricycle": 2,
+   "awning-tricycle": 3,
+   "bus": 3,
+   "motor": 3
+  },
+  "test_bus_share_pct": 24.5
+ },
+ "copies_yolo26n_vd10_s640": [
+  5.95,
+  -0.0047,
+  -0.0226
+ ],
+ "copies_yolo26n_vd10_s960": [
+  6.0,
+  -0.0082,
+  -0.0258
+ ],
+ "copies_yolo26n_vd10_s1280": [
+  6.01,
+  -0.0123,
+  -0.0298
+ ],
+ "copies_yolo26s_vd10_s640": [
+  5.02,
+  -0.0025,
+  -0.0153
+ ],
+ "copies_yolo26s_vd10_s960": [
+  4.94,
+  -0.0067,
+  -0.0188
+ ],
+ "copies_yolo26s_vd10_s1280": [
+  4.86,
+  -0.0085,
+  -0.0205
+ ],
+ "copies_yolov10n_vd10_s640": [
+  5.8,
+  -0.0017,
+  -0.0167
+ ],
+ "copies_yolov10n_vd10_s960": [
+  6.27,
+  -0.0067,
+  -0.0235
+ ],
+ "copies_yolov10n_vd10_s1280": [
+  6.39,
+  -0.0087,
+  -0.0259
+ ]
+}

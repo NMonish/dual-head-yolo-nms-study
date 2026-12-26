@@ -1,0 +1,66 @@
+{
+ "YOLO26n all": {
+  "objects": 38759,
+  "nms": 18.13,
+  "nmsfree": 17.49,
+  "gap": -0.64,
+  "lo": -0.85,
+  "hi": -0.47
+ },
+ "YOLO26n small": {
+  "objects": 26586,
+  "nms": 9.97,
+  "nmsfree": 9.65,
+  "gap": -0.32,
+  "lo": -0.54,
+  "hi": -0.15
+ },
+ "YOLO26n medium": {
+  "objects": 11105,
+  "nms": 27.2,
+  "nmsfree": 26.16,
+  "gap": -1.04,
+  "lo": -1.44,
+  "hi": -0.64
+ },
+ "YOLO26n large": {
+  "objects": 1068,
+  "nms": 43.44,
+  "nmsfree": 40.32,
+  "gap": -3.12,
+  "lo": -4.71,
+  "hi": 0.8
+ },
+ "YOLOv10n all": {
+  "objects": 38759,
+  "nms": 18.47,
+  "nmsfree": 18.1,
+  "gap": -0.37,
+  "lo": -0.72,
+  "hi": -0.21
+ },
+ "YOLOv10n small": {
+  "objects": 26586,
+  "nms": 9.85,
+  "nmsfree": 9.97,
+  "gap": 0.12,
+  "lo": -0.12,
+  "hi": 0.32
+ },
+ "YOLOv10n medium": {
+  "objects": 11105,
+  "nms": 28.29,
+  "nmsfree": 27.6,
+  "gap": -0.7,
+  "lo": -1.28,
+  "hi": -0.3
+ },
+ "YOLOv10n large": {
+  "objects": 1068,
+  "nms": 41.3,
+  "nmsfree": 40.74,
+  "gap": -0.56,
+  "lo": -7.51,
+  "hi": 3.29
+ }
+}

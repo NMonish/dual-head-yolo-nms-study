@@ -1,0 +1,5 @@
+size_px,objects,missed_by_both,no_matching_box,score_below_025,wrong_class
+under 8,12005,9828,6427,2828,573
+8-16,15103,7873,3630,3015,1228
+16-32,8719,2603,956,959,688
+32 and over,2932,458,111,123,224

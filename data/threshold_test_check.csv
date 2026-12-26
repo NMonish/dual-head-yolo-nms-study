@@ -1,0 +1,7 @@
+model,option,threshold_from_val,val_F1,test_F1,test_best_F1,test_best_threshold,lost_by_val_threshold,test_F1_at_025
+YOLO26n,NMS head,0.22,0.547,0.4912,0.4914,0.21,0.0002,0.4887
+YOLO26n,NMS-free head,0.19,0.5214,0.4728,0.4733,0.2,0.0004,0.4682
+YOLO26n,"NMS-free, copies removed",0.18,0.5405,0.4853,0.4858,0.17,0.0005,0.4749
+YOLOv10n,NMS head,0.22,0.5413,0.4858,0.4858,0.23,0.0,0.4855
+YOLOv10n,NMS-free head,0.21,0.5251,0.4751,0.4751,0.21,0.0,0.4728
+YOLOv10n,"NMS-free, copies removed",0.19,0.5394,0.4845,0.4845,0.19,0.0,0.4786

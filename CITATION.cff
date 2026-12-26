@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, the results or the weights, please cite the paper (reference to be added after publication)."
+title: "NMS-Free Versus NMS-Based Inference in Dual-Head YOLO Models: code, results and weights"
+type: software
+license: AGPL-3.0-only
+authors:
+  - family-names: Namana
+    given-names: Monish Sai Krishna
+    affiliation: "GITAM, Visakhapatnam, India"
+    orcid: "https://orcid.org/0009-0008-0231-2012"
+  - family-names: Kumar
+    given-names: "B. Udaya"
+    affiliation: "GITAM, Visakhapatnam, India"
+    orcid: "https://orcid.org/0000-0003-0368-3903"
