@@ -13,7 +13,7 @@ YOLO26 and YOLOv10 are trained with two heads: one needs non-maximum suppression
 | YOLOv10n | 18.53 | 18.12 | 75% |
 
 - The NMS head has the higher AP in all 112 paired VisDrone comparisons. Different class-selection rules for the two heads can reverse this.
-- With compiled NMS, the NMS-free head saves 7–12% latency and 5–9% energy per image on the Jetson. Against NMS written in Python it is more than five times faster.
+- With compiled NMS, the NMS-free head saves 7–12% latency and 5–9% energy per image on the Jetson. Against NMS written in Python it is about 5.6 times faster at 640 pixels and 4.3 times at 960 pixels.
 
 ## Folders
 
