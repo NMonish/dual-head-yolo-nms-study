@@ -95,4 +95,4 @@ The code and the trained weights are released under [AGPL-3.0](LICENSE), the lic
 
 ## Citation and contact
 
-Please cite the paper; the reference will be added after publication. Contact: B. Udaya Kumar, ubudidi@gitam.edu.
+Please cite the paper; the reference will be added after publication. Contact: Monish Sai Krishna N, mnamana@gitam.in.
