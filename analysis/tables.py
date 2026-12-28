@@ -47,10 +47,10 @@ for sp, sz in (("Valid", "640"), ("Valid", "1280"), ("TestDev", "640")):
 save(5, ["Images", "Test size", "Model", "Several classes, both heads", "Highest-scoring class only, both heads", "Several for NMS-free, highest-scoring only for NMS"], rows)
 
 # Table 6: true positives at the same threshold and at the same number of detections (analysis/why_gap_all_runs.py)
-Y = json.load(open(D / "why_gap_all_runs.json")); f3 = lambda v: minus("{:+.1f} [{:+.1f}, {:+.1f}]".format(*v)); rows = []
+Y = json.load(open(D / "why_gap_all_runs.json")); f3 = lambda v, d=1: minus("{:+.{d}f} [{:+.{d}f}, {:+.{d}f}]".format(*v, d=d)); rows = []
 SET = (("yolo26n_vd10_s640_best", "YOLO26n, 640"), ("yolo26s_vd10_s640_best", "YOLO26s, 640"), ("yolov10n_vd10_s640_best", "YOLOv10n, 640"), ("yolo26n_vd10_i960_s960_best", "YOLO26n, 960"))
 for sp, nm in (("val", "Validation"), ("test", "Test-dev")):
-    for k, lab in SET: rows.append([nm, lab, f3(Y[k][f"{sp}_same25"]), f3(Y[k][f"{sp}_equalcount_free"]), f3(Y[k][f"{sp}_equalcount_clean"])])
+    for k, lab in SET: rows.append([nm, lab, f3(Y[k][f"{sp}_same25"]), f3(Y[k][f"{sp}_equalcount_free"]), f3(Y[k][f"{sp}_equalcount_clean"], 2)])
 save(6, ["Images", "Model, input size", "Same threshold (0.25)", "Same number of detections", "Same number, duplicate suppression"], rows)
 
 # Table 7: F1 with validation-chosen thresholds (analysis/limit_and_f1_recovery.py)
